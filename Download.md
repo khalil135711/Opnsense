@@ -87,5 +87,41 @@ Complete installation and reboot.
 <img width="1920" height="1106" alt="Bildschirmfoto 2026-11-19 um 23 22 23" src="https://github.com/user-attachments/assets/74c4d2ab-2414-4e75-9add-2c2c78bce79e" />
 
 
+#### Here are some of the critical elements of the OPNsense user interfaces in the menu bar.
+##### Lobby:
+The OPNsense Lobby menu is a special menu that provides access to a few
+basic features, such as the dashboard, license, password, and logout. It is designed
+to be a quick and easy way to access these features without having to navigate
+through the main menu system.
+##### Dashboard: 
+This menu provides a high-level overview of the system status, including
+information about CPU usage, memory usage, and network traﬃc.
+##### Reporting: 
+This menu provides access to tools for generating reports about the
+OPNsense system and network, such as firewall reports and traﬃc reports.
+##### System: 
+This menu provides access to settings for the OPNsense system, such as
+the hostname, time zone, and networking.
+##### Interfaces: 
+The Interfaces menu in OPNsense provides access to settings for the
+network interfaces on your system. You can use this menu to configure the IP
+addresses, routing, and other settings for your network interfaces.
+##### Firewall: 
+This menu provides access to settings for the OPNsense firewall, such as
+rules, NAT, and port forwarding.
+##### VPN: 
+This menu provides access to settings for the OPNsense VPN server, such as
+protocols, users, and certificates.
+##### Services: 
+This menu provides access to settings for various OPNsense services,
+such as the DHCP server, DNS server, and web server.
+##### Power: 
+The Power menu in OPNsense provides access to options for shutting down
+or restarting your system. You can also use this menu to schedule a shutdown or
+restart.
+##### Help: 
+This menu provides access to the OPNsense documentation and community
+forum.
+
 
 
